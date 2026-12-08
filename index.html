@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sheetal Kukadiya — UI/UX Designer</title>
+<meta name="description" content="Portfolio of Sheetal Kukadiya, a UI/UX designer from Pune, India. Product design led by user psychology and logic, with a fine-arts background.">
+<meta name="theme-color" content="#faf7f0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cinzel:wght@400;600;700&family=Fauna+One&family=Lato:wght@300;400;700&family=Lustria&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <a href="#top" class="logo">Sheetal Kukadiya</a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu"><span></span><span></span><span class="sr">Menu</span></button>
+  <nav id="menu" class="menu" aria-label="Primary">
+    <span class="nav-ind" id="navInd" aria-hidden="true"></span>
+    <a href="#work">Work</a>
+    <a href="#process">Process</a>
+    <a href="#tools">Tools</a>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact" class="cta">Let’s talk</a>
+  </nav>
+  <i class="nav-prog" id="navProg" aria-hidden="true"></i>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero-sky" id="heroSky" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <a class="status reveal" href="#contact"><i></i>Open to UI/UX design roles</a>
+      <p class="role reveal">UI/UX Designer · Pune</p>
+      <h1 class="reveal">Sheetal<br><em>Kukadiya</em></h1>
+      <p class="lede reveal">Right now I’m interning on GearUp and Siterix Pro, working out how people decide and where they get stuck. Psychology and logic come first. Then my fine-arts eye takes over, for hierarchy, colour and screens that feel calm.</p>
+      <div class="hero-cta reveal">
+        <a class="btn" href="#work">View case studies</a>
+        <a class="link" href="https://www.behance.net/sheetalkukadiya1" target="_blank" rel="noopener">Behance ↗</a>
+      </div>
+    </div>
+    <figure class="hero-art reveal">
+      <div class="stage" id="stage">
+        <div class="tilt" id="heroTilt">
+          <canvas class="brush" id="paintCv" role="img" aria-label="A blank canvas. Draw on it with your mouse or finger."></canvas>
+          <p class="canvas-hint" id="canvasHint" aria-hidden="true">I paint too.<br>Your turn.</p>
+        </div>
+        <i class="tape t1" aria-hidden="true"></i><i class="tape t2" aria-hidden="true"></i>
+      </div>
+      <figcaption>
+        <span class="swatches" role="group" aria-label="Paint colours"><button type="button" class="sw on" data-c="#1c3aa9" style="--c:#1c3aa9" aria-label="Cobalt" aria-pressed="true"></button><button type="button" class="sw" data-c="#e2553a" style="--c:#e2553a" aria-label="Vermilion" aria-pressed="false"></button><button type="button" class="sw" data-c="#f6ee7b" style="--c:#f6ee7b" aria-label="Butter yellow" aria-pressed="false"></button><button type="button" class="sw" data-c="#8fb5a0" style="--c:#8fb5a0" aria-label="Sage green" aria-pressed="false"></button><button type="button" class="sw" data-c="#14131a" style="--c:#14131a" aria-label="Ink black" aria-pressed="false"></button><button type="button" class="sw" data-c="#fffdf8" style="--c:#fffdf8" aria-label="White" aria-pressed="false"></button></span>
+        <span class="sizes" role="group" aria-label="Brush size"><button type="button" class="sz" data-s=".55" aria-label="Thin brush" aria-pressed="false"><i style="--d:5px"></i></button><button type="button" class="sz on" data-s="1" aria-label="Medium brush" aria-pressed="true"><i style="--d:10px"></i></button><button type="button" class="sz" data-s="1.8" aria-label="Thick brush" aria-pressed="false"><i style="--d:17px"></i></button></span>
+        <span class="tools"><button class="repaint" id="clearCv" type="button">Clear</button><button class="repaint" id="saveCv" type="button">Save</button></span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ WORK ============ -->
+<section class="work" id="work">
+  <div class="work-main">
+    <div class="work-left">
+      <div><p class="chap reveal"><b>01</b>First, the work</p>
+      <h2 class="reveal">Case<br>Studies</h2></div>
+      <p class="sub reveal">Pick a book to read the case study, and drag books to rearrange them within their shelf.</p>
+    </div>
+    <div class="case-wrap">
+      <div class="case reveal">
+        <div class="bay now">
+          <div class="shelf" data-shelf="current" role="list" aria-label="Live projects">
+          <button class="book big" data-book="gearup" style="--w:96px;--h:410px;--c:#f6ee7b" aria-label="Open case study: GearUp, learning and assessment platform"><span class="spine-title">GearUp</span><span class="ic"></span></button>
+          <button class="book big" data-book="siterix" style="--w:104px;--h:436px;--c:#c9a9f7" aria-label="Open case study: Siterix Pro"><span class="spine-title">Siterix Pro</span><span class="ic sq"></span></button>
+          </div>
+          <p class="shelf-label">Live</p>
+        </div>
+        <div class="bay">
+          <div class="shelf" data-shelf="previous" role="list" aria-label="Previous projects">
+          <button class="book" data-book="evaro" style="--w:84px;--h:372px;--c:#e4eec7" aria-label="Open case study: Evaro Labs, skincare website"><span class="spine-title">Evaro Labs</span><span class="ic"></span></button>
+          <button class="book" data-book="strava" style="--w:82px;--h:358px;--c:#ffc3a3" aria-label="Open case study: Strava"><span class="spine-title">Strava</span><span class="ic sq"></span></button>
+          <button class="book" data-book="pigmenta" style="--w:80px;--h:344px;--c:#f39be8" aria-label="Open case study: Pigmenta, artist community platform"><span class="spine-title">Pigmenta</span><span class="ic sq"></span></button>
+          <button class="book" data-book="berrio" style="--w:88px;--h:332px;--c:#a9caf6" aria-label="Open case study: Berrio Logistics, website redesign"><span class="spine-title">Berrio Logistics</span><span class="ic"></span></button>
+          <button class="book" data-book="slack" style="--w:78px;--h:362px;--c:#ffd0a6" aria-label="Open case study: Slack and Grammarly UI recreation"><span class="spine-title">Slack &amp; Grammarly</span><span class="ic sq"></span></button>
+          <button class="book" data-book="fabric" style="--w:78px;--h:312px;--c:#fffdf8" aria-label="Open case study: Fabric art, AAS Painting and Anjor"><span class="spine-title">Fabric Art</span><span class="ic sq"></span></button>
+          <a class="lean" href="https://www.behance.net/sheetalkukadiya1" target="_blank" rel="noopener" aria-label="More work on Behance (opens in a new tab)"><span>Behance ↗</span></a>
+          </div>
+          <p class="shelf-label">Previous</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="section" id="process">
+  <div class="wrap">
+    <p class="chap reveal"><b>02</b>Here’s how I get there</p>
+    <h2 class="reveal">How I work.</h2>
+    <p class="sub reveal">AI is how I make faster. Judgement is how I decide what stays.</p>
+    <ol class="journey reveal" id="journey">
+      <li class="jtrack" aria-hidden="true">
+        <svg class="jscene" viewBox="0 0 1000 440" aria-hidden="true"><defs><filter id="sk" x="-2%" y="-2%" width="104%" height="104%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4"/></filter></defs><g><path class="face" style="--c:#fbf6ea" d="M296.0 173.8 L384.4 218.0 L296.0 262.2 L207.6 218.0Z"/><path class="face" style="--c:#a9caf6" d="M207.6 236.0 L296.0 280.2 L296.0 262.2 L207.6 218.0Z"/><path class="face" style="--c:#86a9dc" d="M384.4 236.0 L296.0 280.2 L296.0 262.2 L384.4 218.0Z"/><path class="face" style="--c:#fbf6ea" d="M704.0 173.8 L792.4 218.0 L704.0 262.2 L615.6 218.0Z"/><path class="face" style="--c:#f39be8" d="M615.6 236.0 L704.0 280.2 L704.0 262.2 L615.6 218.0Z"/><path class="face" style="--c:#d57ac8" d="M792.4 236.0 L704.0 280.2 L704.0 262.2 L792.4 218.0Z"/><g class="blk"><path class="face" style="--c:#d3e5fb" d="M296.0 168.2 L327.3 183.8 L296.0 199.4 L264.7 183.8Z"/><path class="face" style="--c:#a9caf6" d="M264.7 218.0 L296.0 233.6 L296.0 199.4 L264.7 183.8Z"/><path class="face" style="--c:#86a9dc" d="M327.3 218.0 L296.0 233.6 L296.0 199.4 L327.3 183.8Z"/><path class="face" style="--c:#f1f7de" d="M296.0 132.2 L327.3 147.8 L296.0 163.4 L264.7 147.8Z"/><path class="face" style="--c:#e4eec7" d="M264.7 182.0 L296.0 197.6 L296.0 163.4 L264.7 147.8Z"/><path class="face" style="--c:#c3d09a" d="M327.3 182.0 L296.0 197.6 L296.0 163.4 L327.3 147.8Z"/></g><g class="blk"><path class="face" style="--c:#fac9f3" d="M704.0 168.2 L735.3 183.8 L704.0 199.4 L672.7 183.8Z"/><path class="face" style="--c:#f39be8" d="M672.7 218.0 L704.0 233.6 L704.0 199.4 L672.7 183.8Z"/><path class="face" style="--c:#d57ac8" d="M735.3 218.0 L704.0 233.6 L704.0 199.4 L735.3 183.8Z"/><path class="face" style="--c:#e5d6fb" d="M704.0 132.2 L735.3 147.8 L704.0 163.4 L672.7 147.8Z"/><path class="face" style="--c:#c9a9f7" d="M672.7 182.0 L704.0 197.6 L704.0 163.4 L672.7 147.8Z"/><path class="face" style="--c:#a98ae0" d="M735.3 182.0 L704.0 197.6 L704.0 163.4 L735.3 147.8Z"/><path class="face" style="--c:#fbf6a8" d="M704.0 96.2 L735.3 111.8 L704.0 127.4 L672.7 111.8Z"/><path class="face" style="--c:#f6ee7b" d="M672.7 146.0 L704.0 161.6 L704.0 127.4 L672.7 111.8Z"/><path class="face" style="--c:#d9cf4a" d="M735.3 146.0 L704.0 161.6 L704.0 127.4 L735.3 111.8Z"/></g><path class="face" style="--c:#fbf6a8" d="M234.8 231.6 L268.8 248.6 L153.2 306.4 L119.2 289.4Z"/><path class="face" style="--c:#f6ee7b" d="M119.2 307.4 L153.2 324.4 L153.2 306.4 L119.2 289.4Z"/><path class="face" style="--c:#d9cf4a" d="M268.8 266.6 L153.2 324.4 L153.2 306.4 L268.8 248.6Z"/><path class="centre" d="M251.8 240.1 L136.2 297.9"/><path class="face" style="--c:#fbf6a8" d="M357.2 231.6 L472.8 289.4 L438.8 306.4 L323.2 248.6Z"/><path class="face" style="--c:#f6ee7b" d="M323.2 266.6 L438.8 324.4 L438.8 306.4 L323.2 248.6Z"/><path class="face" style="--c:#d9cf4a" d="M472.8 307.4 L438.8 324.4 L438.8 306.4 L472.8 289.4Z"/><path class="centre" d="M340.2 240.1 L455.8 297.9"/><path class="face" style="--c:#fbf6a8" d="M642.8 231.6 L676.8 248.6 L561.2 306.4 L527.2 289.4Z"/><path class="face" style="--c:#f6ee7b" d="M527.2 307.4 L561.2 324.4 L561.2 306.4 L527.2 289.4Z"/><path class="face" style="--c:#d9cf4a" d="M676.8 266.6 L561.2 324.4 L561.2 306.4 L676.8 248.6Z"/><path class="centre" d="M659.8 240.1 L544.2 297.9"/><path class="face" style="--c:#fbf6a8" d="M765.2 231.6 L880.8 289.4 L846.8 306.4 L731.2 248.6Z"/><path class="face" style="--c:#f6ee7b" d="M731.2 266.6 L846.8 324.4 L846.8 306.4 L731.2 248.6Z"/><path class="face" style="--c:#d9cf4a" d="M880.8 307.4 L846.8 324.4 L846.8 306.4 L880.8 289.4Z"/><path class="centre" d="M748.2 240.1 L863.8 297.9"/><path class="face" style="--c:#fbf6ea" d="M92.0 275.8 L180.4 320.0 L92.0 364.2 L3.6 320.0Z"/><path class="face" style="--c:#c9a9f7" d="M3.6 338.0 L92.0 382.2 L92.0 364.2 L3.6 320.0Z"/><path class="face" style="--c:#a98ae0" d="M180.4 338.0 L92.0 382.2 L92.0 364.2 L180.4 320.0Z"/><path class="face" style="--c:#fbf6ea" d="M500.0 275.8 L588.4 320.0 L500.0 364.2 L411.6 320.0Z"/><path class="face" style="--c:#ffd0a6" d="M411.6 338.0 L500.0 382.2 L500.0 364.2 L411.6 320.0Z"/><path class="face" style="--c:#e6b07e" d="M588.4 338.0 L500.0 382.2 L500.0 364.2 L588.4 320.0Z"/><path class="face" style="--c:#fbf6ea" d="M908.0 275.8 L996.4 320.0 L908.0 364.2 L819.6 320.0Z"/><path class="face" style="--c:#e4eec7" d="M819.6 338.0 L908.0 382.2 L908.0 364.2 L819.6 320.0Z"/><path class="face" style="--c:#c3d09a" d="M996.4 338.0 L908.0 382.2 L908.0 364.2 L996.4 320.0Z"/><g class="blk"><path class="face" style="--c:#e5d6fb" d="M92.0 270.2 L123.3 285.8 L92.0 301.4 L60.7 285.8Z"/><path class="face" style="--c:#c9a9f7" d="M60.7 320.0 L92.0 335.6 L92.0 301.4 L60.7 285.8Z"/><path class="face" style="--c:#a98ae0" d="M123.3 320.0 L92.0 335.6 L92.0 301.4 L123.3 285.8Z"/></g><g class="blk"><path class="face" style="--c:#ffe8d2" d="M483.0 261.7 L514.3 277.3 L483.0 292.9 L451.7 277.3Z"/><path class="face" style="--c:#ffd0a6" d="M451.7 311.5 L483.0 327.1 L483.0 292.9 L451.7 277.3Z"/><path class="face" style="--c:#e6b07e" d="M514.3 311.5 L483.0 327.1 L483.0 292.9 L514.3 277.3Z"/><path class="face" style="--c:#fbf6a8" d="M517.0 278.7 L548.3 294.3 L517.0 309.9 L485.7 294.3Z"/><path class="face" style="--c:#f6ee7b" d="M485.7 328.5 L517.0 344.1 L517.0 309.9 L485.7 294.3Z"/><path class="face" style="--c:#d9cf4a" d="M548.3 328.5 L517.0 344.1 L517.0 309.9 L548.3 294.3Z"/></g><g class="blk"><path class="face" style="--c:#f1f7de" d="M891.0 261.7 L922.3 277.3 L891.0 292.9 L859.7 277.3Z"/><path class="face" style="--c:#e4eec7" d="M859.7 311.5 L891.0 327.1 L891.0 292.9 L859.7 277.3Z"/><path class="face" style="--c:#c3d09a" d="M922.3 311.5 L891.0 327.1 L891.0 292.9 L922.3 277.3Z"/><path class="face" style="--c:#d3e5fb" d="M891.0 225.7 L922.3 241.3 L891.0 256.9 L859.7 241.3Z"/><path class="face" style="--c:#a9caf6" d="M859.7 275.5 L891.0 291.1 L891.0 256.9 L859.7 241.3Z"/><path class="face" style="--c:#86a9dc" d="M922.3 275.5 L891.0 291.1 L891.0 256.9 L922.3 241.3Z"/><path class="face" style="--c:#ffe8d2" d="M925.0 278.7 L956.3 294.3 L925.0 309.9 L893.7 294.3Z"/><path class="face" style="--c:#ffd0a6" d="M893.7 328.5 L925.0 344.1 L925.0 309.9 L893.7 294.3Z"/><path class="face" style="--c:#e6b07e" d="M956.3 328.5 L925.0 344.1 L925.0 309.9 L956.3 294.3Z"/></g><g class="deco"><path d="M92 214v-8M72 218l-5-6M112 218l5-6" stroke="#a98ae0" stroke-width="2.4"/><path d="M60 240c12-18 52-18 64 0c-12 18-52 18-64 0z" fill="#fff" stroke="#2a2540" stroke-width="1.6"/><circle cx="92" cy="240" r="10.5" fill="#a98ae0" stroke="#2a2540" stroke-width="1.4"/><circle cx="92" cy="240" r="4.6" fill="#2a2540" stroke="none"/><circle cx="95.4" cy="236.6" r="2.2" fill="#fff" stroke="none"/></g><g class="qb"><circle cx="296" cy="92" r="20" fill="#1c3aa9" stroke="#2a2540" stroke-width="1.5"/><path d="M287 108l9 14 9-14z" fill="#1c3aa9" stroke="#2a2540" stroke-width="1.5" stroke-linejoin="round"/><circle cx="296" cy="92" r="18.2" fill="#1c3aa9" stroke="none"/><path d="M287 108l9 12 9-12z" fill="#1c3aa9" stroke="none"/><path d="M290 87c0-9 12-9 12 0 0 6-6 6-6 12" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/><circle cx="296" cy="106" r="2.3" fill="#fff" stroke="none"/></g><g class="deco"><rect x="372" y="121" width="256" height="9" rx="4.5" fill="#e4dff0" stroke="#2a2540" stroke-width="1.4"/><rect x="365" y="114" width="9" height="23" rx="3.5" fill="#2a2540" stroke="none"/><rect x="626" y="114" width="9" height="23" rx="3.5" fill="#2a2540" stroke="none"/><rect x="486" y="118" width="28" height="16" rx="5" fill="#fffdf8" stroke="#2a2540" stroke-width="1.4"/><g class="swing" style="transform-origin:500px 134px"><path d="M500 134V190" stroke-width="1.4"/><rect x="486" y="188" width="28" height="11" rx="4" fill="#2a2540" stroke="none"/><path d="M489 199l-9 17M511 199l9 17" stroke="#2a2540" stroke-width="2.6" stroke-linecap="round"/><g class="ghost"><path class="face ghostf" style="--c:#ffe8d2" d="M500.0 223.4 L531.3 239.0 L500.0 254.6 L468.7 239.0Z"/><path class="face ghostf" style="--c:#ffd0a6" d="M468.7 273.2 L500.0 288.8 L500.0 254.6 L468.7 239.0Z"/><path class="face ghostf" style="--c:#e6b07e" d="M531.3 273.2 L500.0 288.8 L500.0 254.6 L531.3 239.0Z"/></g></g></g><g class="deco"><path d="M791 209l22 22" stroke="#2a2540" stroke-width="7" stroke-linecap="round"/><circle cx="774" cy="192" r="25" fill="#fff" fill-opacity=".9" stroke="#2a2540" stroke-width="3.2"/><path d="M762 192l8 8 15-17" fill="none" stroke="#2eb67d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g><g class="deco"><g transform="translate(954 218)"><path d="M18 5A15 15 0 1 0 22 22" fill="none" stroke="#2a2540" stroke-width="3" stroke-linecap="round"/><path d="M22 -4v14h-14z" fill="#2a2540" stroke="none" transform="rotate(8 22 6)"/></g></g><g id="walker" class="walker" data-pts="92.0,320.0;296.0,218.0;500.0,320.0;704.0,218.0;908.0,320.0"><g class="wb"><g transform="scale(.74) translate(-22 -62)"><ellipse cx="22" cy="62" rx="13" ry="3" fill="#2a2540" opacity=".18" stroke="none"/><rect x="14" y="43" width="7" height="18" rx="3.5" fill="#2a2540" stroke="none"/><rect x="23" y="43" width="7" height="18" rx="3.5" fill="#2a2540" stroke="none"/><rect x="12" y="58" width="11" height="4.5" rx="2.2" fill="#e2553a" stroke="none"/><rect x="21" y="58" width="11" height="4.5" rx="2.2" fill="#e2553a" stroke="none"/><rect x="10" y="25" width="24" height="25" rx="9" fill="#f6ee7b" stroke="#2a2540" stroke-width="1.8"/><path d="M33 31l9-8" fill="none" stroke="#2a2540" stroke-width="4" stroke-linecap="round"/><path d="M33 31l9-8" fill="none" stroke="#f6ee7b" stroke-width="1.6" stroke-linecap="round"/><path d="M42 23l6-8" stroke="#8a6a4a" stroke-width="2.4" stroke-linecap="round"/><circle cx="49" cy="14" r="3.2" fill="#e2553a" stroke="none"/><circle cx="22" cy="14" r="10" fill="#f2c9a0" stroke="#2a2540" stroke-width="1.8"/><path d="M12 14c-2-11 22-12 20 0-3-4-6-6-10-6s-7 2-10 6z" fill="#1c3aa9" stroke="#2a2540" stroke-width="1.4" stroke-linejoin="round"/><circle cx="22" cy="3" r="4.5" fill="#1c3aa9" stroke="#2a2540" stroke-width="1.4"/><circle cx="18.5" cy="15" r="1.2" fill="#2a2540" stroke="none"/><circle cx="25.5" cy="15" r="1.2" fill="#2a2540" stroke="none"/><path d="M19 19c2 2 4 2 6 0" fill="none" stroke="#2a2540" stroke-width="1.3" stroke-linecap="round"/></g></g></g></g></svg>
+        <span class="jnote" style="left:9.2%">look closely</span><span class="jnote" style="left:29.6%">what if…?</span><span class="jnote" style="left:50.0%">build fast</span><span class="jnote" style="left:70.4%">does it work?</span><span class="jnote" style="left:90.8%">again!</span>
+      </li>
+      <li class="jstep" style="grid-column:1;--c:#c9a9f7"><h3>Observe</h3><p>Study the product, its users and the context. I review <mark class="hl">real screens</mark>, gather references and note <mark class="hl">where people hesitate or get confused</mark>.</p></li>
+      <li class="jstep" style="grid-column:2;--c:#a9caf6"><h3>Hypothesise</h3><p>I turn what I see into a <mark class="hl">design question</mark> grounded in how people think and behave, tied to a <mark class="hl">UX need</mark> or a <mark class="hl">product requirement</mark>.</p></li>
+      <li class="jstep" style="grid-column:3;--c:#ffd0a6"><h3>Make</h3><p>I use <mark class="hl">AI tools</mark> to build and explore directions quickly: layouts, flows, wording and states. <mark class="hl">Many options, at low cost</mark>.</p></li>
+      <li class="jstep" style="grid-column:4;--c:#f39be8"><h3>Test</h3><p>I test each option against the <mark class="hl">user’s need</mark> and the <mark class="hl">product requirement</mark>, in the running product and with real tasks where I can. <mark class="hl">What does not help gets removed</mark>.</p></li>
+      <li class="jstep" style="grid-column:5;--c:#bfd68a"><h3>Refine</h3><p>I act on what the test shows: <mark class="hl">specific changes</mark>, polished details, checked states and screen sizes. Then <mark class="hl">I go round again</mark>.</p></li>
+    </ol>
+    <p class="journey-note reveal">AI helps me make and try more ideas in less time. <mark>The decisions stay mine</mark>, and they are driven by the <mark class="hl">user’s needs</mark> and the <mark class="hl">product’s requirements</mark>.</p>
+  </div>
+</section>
+
+<!-- ============ TOOLS ============ -->
+<section class="section" id="tools">
+  <div class="wrap">
+    <svg class="desk" viewBox="0 0 560 210" aria-hidden="true" focusable="false">
+      <ellipse cx="285" cy="186" rx="190" ry="9" fill="#5a3f14" opacity=".16"/>
+      <g transform="rotate(-6 75 125)"><rect x="42" y="62" width="70" height="124" rx="12" fill="#2a2540"/><rect x="48" y="72" width="58" height="104" rx="6" fill="#fbf8ef"/><rect x="53" y="78" width="48" height="10" rx="3" fill="#c9a9f7"/><rect x="53" y="94" width="48" height="26" rx="4" fill="#dcebfc"/><rect x="53" y="125" width="22" height="22" rx="4" fill="#ffeedd"/><rect x="79" y="125" width="22" height="22" rx="4" fill="#fcdcf7"/><rect x="53" y="152" width="48" height="8" rx="3" fill="#e9f1d3"/><rect x="66" y="166" width="22" height="4" rx="2" fill="#2a2540" opacity=".4"/></g>
+      <path d="M128 186h300l-10-24H138z" fill="#c8cdd4"/><path d="M128 186h300v4a4 4 0 0 1-4 4H132a4 4 0 0 1-4-4z" fill="#a9afb8"/><rect x="262" y="168" width="32" height="5" rx="2.5" fill="#a9afb8"/>
+      <rect x="150" y="14" width="260" height="150" rx="11" fill="#2a2540"/><rect x="160" y="24" width="240" height="130" rx="4" fill="#fbf8ef"/>
+      <rect x="160" y="24" width="240" height="14" rx="4" fill="#e9e2d3"/><circle cx="172" cy="31" r="2.6" fill="#e2553a"/><circle cx="181" cy="31" r="2.6" fill="#f2b134"/><circle cx="190" cy="31" r="2.6" fill="#2eb67d"/>
+      <rect x="160" y="38" width="46" height="116" fill="#ece1fc"/><rect x="167" y="48" width="32" height="6" rx="3" fill="#c9a9f7"/><rect x="167" y="60" width="26" height="5" rx="2.5" fill="#fff"/><rect x="167" y="71" width="30" height="5" rx="2.5" fill="#fff"/><rect x="167" y="82" width="22" height="5" rx="2.5" fill="#fff"/>
+      <rect x="216" y="48" width="86" height="42" rx="6" fill="#dcebfc"/><rect x="310" y="48" width="80" height="42" rx="6" fill="#ffeedd"/><rect x="216" y="98" width="52" height="46" rx="6" fill="#fcdcf7"/><rect x="276" y="98" width="114" height="20" rx="6" fill="#e9f1d3"/><rect x="276" y="124" width="114" height="20" rx="6" fill="#f6ee7b"/>
+      <rect x="224" y="56" width="40" height="6" rx="3" fill="#86a9dc"/><rect x="318" y="56" width="34" height="6" rx="3" fill="#e6b07e"/>
+      <rect x="302" y="52" width="104" height="52" rx="2" fill="none" stroke="#1c3aa9" stroke-width="1.4" stroke-dasharray="3 2"/><g fill="#fff" stroke="#1c3aa9" stroke-width="1.2"><rect x="299" y="49" width="6" height="6"/><rect x="403" y="49" width="6" height="6"/><rect x="299" y="101" width="6" height="6"/><rect x="403" y="101" width="6" height="6"/></g>
+      <path d="M352 108l0 18 4.5-4 3 7 3-1.4-3-6.8 6-.4z" fill="#2a2540" stroke="#fff" stroke-width="1"/>
+      <g><path d="M440 120h50v46a10 10 0 0 1-10 10h-30a10 10 0 0 1-10-10z" fill="#1c3aa9"/><path d="M490 130h8a10 10 0 0 1 0 28h-8" fill="none" stroke="#1c3aa9" stroke-width="7"/><rect x="440" y="120" width="50" height="8" rx="3" fill="#2d52d4"/><path d="M452 140h26M452 150h18" stroke="#f3e6c8" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+      <g class="steam" fill="none" stroke="#8d8aa0" stroke-width="2.4" stroke-linecap="round" opacity=".6"><path d="M452 108c-6-8 6-12 0-22"/><path d="M466 108c-6-8 6-12 0-22"/><path d="M480 108c-6-8 6-12 0-22"/></g></g>
+      <g><path d="M512 186l-4-34h44l-4 34z" fill="#e2553a"/><rect x="505" y="146" width="54" height="9" rx="3" fill="#c9432a"/><path d="M532 146c-18-6-24-26-14-42 12 8 16 24 14 42z" fill="#4aa564"/><path d="M532 146c14-10 22-30 12-46-12 12-14 30-12 46z" fill="#7dc38a"/><path d="M532 146c-4-14-2-34 0-52 5 16 4 36 0 52z" fill="#3a8c53"/></g>
+      <g transform="rotate(-8 100 200)"><rect x="30" y="193" width="120" height="9" rx="2" fill="#f6d76a"/><path d="M150 193l14 4.5-14 4.5z" fill="#e8c9a0"/><path d="M160 195.5l4 2-4 2z" fill="#2b2b33"/><rect x="24" y="193" width="9" height="9" rx="2" fill="#e97f9a"/></g>
+    </svg>
+    <p class="chap reveal"><b>03</b>What’s on my desk</p>
+    <h2 class="reveal">Tools.</h2>
+    <p class="sub reveal">My toolkit for thinking, making and testing.</p>
+    <div class="tools-list bento"><div class="tool-group g-design reveal"><h3>Design</h3><ul><li class="tool" style="--c:#a9caf6"><span class="ico"><img src="icons/figma.png" alt="" width="28" height="28" loading="lazy"></span><b>Figma</b><span>Interface design and prototyping</span></li><li class="tool" style="--c:#f39be8"><span class="ico full"><img src="icons/photoshop.png" alt="" width="28" height="28" loading="lazy"></span><b>Adobe Photoshop</b><span>Image editing and compositing</span></li><li class="tool" style="--c:#ffd0a6"><span class="ico full"><img src="icons/illustrator.png" alt="" width="28" height="28" loading="lazy"></span><b>Adobe Illustrator</b><span>Vector graphics and logos</span></li></ul></div><div class="tool-group g-ai reveal"><h3>AI</h3><ul><li class="tool" style="--c:#ffc3a3"><span class="ico full"><img src="icons/claude.png" alt="" width="28" height="28" loading="lazy"></span><b>Claude</b><span>AI assistant</span></li><li class="tool" style="--c:#e4eec7"><span class="ico full"><img src="icons/chatgpt.png" alt="" width="28" height="28" loading="lazy"></span><b>ChatGPT</b><span>AI assistant</span></li><li class="tool" style="--c:#c9a9f7"><span class="ico full"><img src="icons/antigravity.png" alt="" width="28" height="28" loading="lazy"></span><b>Antigravity</b><span>AI coding environment</span></li><li class="tool" style="--c:#f6ee7b"><span class="ico full"><img src="icons/flow.png" alt="" width="28" height="28" loading="lazy"></span><b>Google Flow</b><span>AI video creation</span></li></ul></div><div class="tool-group g-illus reveal"><h3>Illustration</h3><ul><li class="tool" style="--c:#a9caf6"><span class="ico full"><img src="icons/medibang.png" alt="" width="28" height="28" loading="lazy"></span><b>MediBang Paint</b><span>Digital painting and comics</span></li><li class="tool" style="--c:#e4eec7"><span class="ico full"><img src="icons/clipstudio.png" alt="" width="28" height="28" loading="lazy"></span><b>Clip Studio Paint</b><span>Digital illustration</span></li></ul></div><div class="tool-group g-build reveal"><h3>Build</h3><ul><li class="tool" style="--c:#ffd0a6"><span class="ico full"><img src="icons/vscode.png" alt="" width="28" height="28" loading="lazy"></span><b>VS Code</b><span>Code editor</span></li></ul></div></div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-head">
+        <p class="chap reveal"><b>04</b>Who’s behind it</p>
+        <h2 class="reveal">Psychology, logic <em>and a painter’s eye.</em></h2>
+        <!-- Add real titles later if you like: each book above is just a coloured spine -->
+        <svg class="stack reveal" viewBox="0 0 360 232" aria-hidden="true"><rect x="14" y="204" width="332" height="7" rx="3.5" fill="#2a2540" opacity=".1" stroke="none"/><path d="M60 204v24l24-24z" fill="#b98450"/><path d="M300 204v24l-24-24z" fill="#b98450"/><rect x="8" y="190" width="344" height="14" rx="3" fill="#d9a86c"/><rect x="8" y="190" width="344" height="5" rx="2.5" fill="#ecc896" stroke="none"/><path d="M40 199h30M120 198h46M204 199h24M276 198h48" stroke="#b98450" stroke-width="1.1" opacity=".8"/><g><rect x="24" y="160" width="230" height="30" rx="5" fill="#a9caf6"/><rect x="24" y="160" width="15" height="30" rx="5" fill="#2a2540" opacity=".14" stroke="none"/><path d="M29 163v24M34 163v24" stroke-width="1.2" opacity=".55"/><rect x="42" y="164" width="208" height="22" rx="2.5" fill="#fffdf8" stroke-width="1.2"/><path d="M48 172.5h196M48 177.5h196" stroke="#d9d3c3" stroke-width="1"/></g><g><rect x="44" y="132" width="200" height="28" rx="5" fill="#f39be8"/><rect x="44" y="132" width="15" height="28" rx="5" fill="#2a2540" opacity=".14" stroke="none"/><path d="M49 135v22M54 135v22" stroke-width="1.2" opacity=".55"/><rect x="62" y="136" width="178" height="20" rx="2.5" fill="#fffdf8" stroke-width="1.2"/><path d="M68 143.5h166M68 148.5h166" stroke="#d9d3c3" stroke-width="1"/></g><g><rect x="30" y="104" width="218" height="28" rx="5" fill="#f6ee7b"/><rect x="30" y="104" width="15" height="28" rx="5" fill="#2a2540" opacity=".14" stroke="none"/><path d="M35 107v22M40 107v22" stroke-width="1.2" opacity=".55"/><rect x="48" y="108" width="196" height="20" rx="2.5" fill="#fffdf8" stroke-width="1.2"/><path d="M54 115.5h184M54 120.5h184" stroke="#d9d3c3" stroke-width="1"/></g><g><rect x="52" y="78" width="180" height="26" rx="5" fill="#c9a9f7"/><rect x="52" y="78" width="15" height="26" rx="5" fill="#2a2540" opacity=".14" stroke="none"/><path d="M57 81v20M62 81v20" stroke-width="1.2" opacity=".55"/><rect x="70" y="82" width="158" height="18" rx="2.5" fill="#fffdf8" stroke-width="1.2"/><path d="M76 88.5h146M76 93.5h146" stroke="#d9d3c3" stroke-width="1"/></g><g><rect x="42" y="54" width="196" height="24" rx="5" fill="#bfd68a"/><rect x="42" y="54" width="15" height="24" rx="5" fill="#2a2540" opacity=".14" stroke="none"/><path d="M47 57v18M52 57v18" stroke-width="1.2" opacity=".55"/><rect x="60" y="58" width="174" height="16" rx="2.5" fill="#fffdf8" stroke-width="1.2"/><path d="M66 63.5h162M66 68.5h162" stroke="#d9d3c3" stroke-width="1"/></g><g transform="rotate(-6 128 44)"><rect x="66" y="39" width="112" height="9" rx="1.5" fill="#f6d76a"/><rect x="58" y="39" width="9" height="9" rx="2" fill="#e97f9a"/><path d="M178 39l13 4.5-13 4.5z" fill="#e8c9a0"/><path d="M188 42l3 1.5-3 1.5z" fill="#2a2540" stroke="none"/></g><g><path d="M301 164C284 162 266 152 262 138C280 140 294 150 301 164Z" fill="#7dc38a"/><path d="M301 164C318 162 336 152 340 138C322 140 308 150 301 164Z" fill="#4aa564"/><path d="M301 164C280 152 270 122 284 98C300 114 304 142 301 164Z" fill="#4aa564"/><path d="M301 164C322 152 332 124 318 100C302 116 298 142 301 164Z" fill="#3a8c53"/><path d="M301 164C292 132 294 94 301 72C308 94 310 132 301 164Z" fill="#7dc38a"/><path d="M301 162V80M301 156C292 146 288 128 288 112M301 156C310 146 314 130 314 114" fill="none" stroke-width="1.1" opacity=".55"/><path d="M276 166h50l-5 24h-40z" fill="#e2553a"/><rect x="272" y="159" width="58" height="9" rx="3" fill="#c9432a"/><path d="M284 175h34" stroke="#fff" stroke-width="1.2" opacity=".4"/></g></svg>
+      </div>
+      <div class="about-copy">
+        <p class="reveal">I’m a UI/UX designer who starts with how people think: what they notice, what they expect and where they hesitate. I use that to bring logic and structure to a product, through research, flows and thoughtful interaction design.</p>
+        <p class="reveal">My background in fine arts, graphic design and interface design shapes how it looks. I’ve worked in freelance branding, designed responsive web interfaces, and turned complex ideas into clean, functional products, with a solid grasp of design systems and usability principles.</p>
+        <ul class="facts reveal">
+          <li><span>Education</span>B.V.A. Painting, SNDT Women’s University</li>
+          <li><span>Certified</span>Advanced Certificate in UI/UX Design, Arena Animation</li>
+          <li><span>Languages</span>English · Hindi · Marathi · Gujarati</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PERSONALITY ============ -->
+<section class="section me" id="me">
+  <div class="wrap">
+    <div class="me-head">
+      <p class="chap reveal"><b>05</b>More about me</p>
+      <h2 class="reveal">A philosopher’s curiosity, <em>applied to design.</em></h2>
+      <p class="me-intro reveal">I think like a philosopher: I ask why things are the way they are, and I look for something new to learn every day. In design, that curiosity becomes better questions, clearer reasoning and decisions I can explain. I’m also a social person and very open to anything new, and that mix of curiosity and people shapes how I design.</p>
+    </div>
+
+    <div class="me-strip" aria-label="Creative practice">
+      <div class="stat reveal" style="--c:#f6ee7b"><b>15+</b><span>workshops</span></div>
+      <div class="stat reveal" style="--c:#f39be8"><b>Many</b><span>wall murals</span></div>
+      <div class="stat reveal" style="--c:#a9caf6"><b>Multiple</b><span>exhibitions, shown and visited</span></div>
+      <div class="stat reveal" style="--c:#c9e2b8"><b>Hands-on</b><span>installation work</span></div>
+    </div>
+    <div class="pol-row">
+      <a class="pol reveal" href="#gallery" style="--r:-3deg"><img src="gallery/04-workshops/04-bird-house-workshop-group-at-Barclays.jpg" alt="A group holding the bird houses they made at a workshop" loading="lazy"><span>Bird house workshop at Barclays</span></a>
+      <a class="pol reveal" href="#gallery" style="--r:2deg"><img src="gallery/02-murals/01-mural-in-progress.jpg" alt="Painting a wall mural" loading="lazy"><span>Painting a wall</span></a>
+      <a class="pol reveal" href="#gallery" style="--r:-1.5deg"><img src="gallery/03-exhibitions/03-paper-sketch-installation.jpg" alt="In front of a paper sketch installation at an exhibition" loading="lazy"><span>An installation, up close</span></a>
+    </div>
+    <ul class="traits">
+      <li class="trait reveal" style="--c:#f6ee7b"><span class="tn">01</span><h3>Questions before solutions</h3><p>I start by asking what people notice, what they expect and where they hesitate. I look for the reason behind a behaviour before I propose a design.</p></li>
+      <li class="trait reveal" style="--c:#f39be8"><span class="tn">02</span><h3>Learning every day</h3><p>Every project is a chance to learn something new: a domain, a pattern, a way people think. What I learn on one piece of work carries straight into the next.</p></li>
+      <li class="trait reveal" style="--c:#a9caf6"><span class="tn">03</span><h3>Reasoned decisions</h3><p>AI helps me move faster, but judgement decides what stays. Every colour, label and layout choice should have a reason I can explain.</p></li>
+      <li class="trait reveal" style="--c:#c9e2b8"><span class="tn">04</span><h3>Build it, then test it</h3><p>I make the idea real first, as a flow, a prototype or a screen. Then I test it and let what people actually do decide what changes.</p></li>
+      <li class="trait reveal" style="--c:#ffd0a6"><span class="tn">05</span><h3>People first</h3><p>I’m a social person. I like talking to people, listening, and finding out what they need. That is where good design starts, and it is how I like to work.</p></li>
+      <li class="trait reveal" style="--c:#d9c7f7"><span class="tn">06</span><h3>Open to new things</h3><p>I say yes to new tools, places and ways of working. Workshops, murals, exhibitions, installations and even an act in college all taught me something I now bring back to design.</p></li>
+    </ul>
+    <div class="lessons">
+      <h3 class="reveal">What workshops taught me about users</h3>
+      <div class="lesson-grid">
+        <div class="lesson reveal" style="--c:#f6ee7b"><span>1</span><h4>Explain it simply</h4><p>In a workshop, a task has to make sense to anyone in a minute. It is the same skill as writing a clear label or a first-run instruction.</p></div>
+        <div class="lesson reveal" style="--c:#f39be8"><span>2</span><h4>Read the room</h4><p>With real people in front of you, confusion shows straight away. I watch where people hesitate and adjust, the way I do in a usability test.</p></div>
+        <div class="lesson reveal" style="--c:#a9caf6"><span>3</span><h4>Adapt on the spot</h4><p>Plans change when real people arrive. I’m comfortable changing direction, and keeping things calm and moving.</p></div>
+      </div>
+    </div>
+    <p class="me-note reveal">Learning something new, <span>every day.</span></p>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="section" id="experience">
+  <div class="wrap sec-center">
+    <p class="chap reveal"><b>06</b>Where I’ve done it</p>
+    <h2 class="reveal">Experience.</h2>
+    <p class="sub reveal">Hover or click a suitcase to open it.</p>
+
+    <div class="cases reveal" id="cases"><article class="suit new open" data-i="0" style="--c:#fbfaf5;--t:#d9d3c3;--w:92%;--r:-0.5deg">
+  <h3><button class="lid" type="button" aria-expanded="true" aria-controls="case0"><i class="lt"></i><i class="lt"></i><span class="plate">UI/UX Design Intern<em>Present</em></span><i class="chev" aria-hidden="true"></i></button></h3>
+  <div class="inside" id="case0" role="region" aria-label="UI/UX Design Intern"><div class="in-wrap"><div class="in-head"><b>UI/UX Design Intern</b><small>DCA Design Consultants Architects · Erandwane, Pune</small><span>Present</span></div><ul>
+            <li>Designing two products, GearUp (a learning and assessment platform) and Siterix Pro (an Android app for site-related report making).</li>
+            <li>UX research and testing: usability testing, user conversations and group testing, with feedback turned into design decisions.</li>
+            <li>Used AI tools to make changes and test the apps faster, on both GearUp and Siterix Pro.</li>
+            <li>Worked closely with developers, gaining practical understanding of backend systems and databases and how they shape design decisions.</li>
+            <li>Worked across app, web app and website, and beyond UI/UX: social media, graphic design and video making.</li>
+          </ul></div></div>
+  <div class="base"></div>
+</article><article class="suit " data-i="1" style="--c:#5f8f8a;--t:#3f6662;--w:100%;--r:0.5deg">
+  <h3><button class="lid" type="button" aria-expanded="false" aria-controls="case1"><i class="lt"></i><i class="lt"></i><span class="plate">Freelance UI/Graphic Designer<em>2024 – Present</em></span><i class="chev" aria-hidden="true"></i></button></h3>
+  <div class="inside" id="case1" role="region" aria-label="Freelance UI/Graphic Designer"><div class="in-wrap"><div class="in-head"><b>Freelance UI/Graphic Designer</b><span>2024 – Present</span></div><ul>
+            <li>Designed branding, digital interfaces, marketing assets and visual communication for client and business requirements.</li>
+            <li>Translated business goals into structured visual solutions using typography, layout, colour and hierarchy.</li>
+            <li>Collaborated directly with clients from requirements and concept development through feedback, iteration and delivery.</li>
+          </ul></div></div>
+  <div class="base"></div>
+</article><article class="suit " data-i="2" style="--c:#1c3aa9;--t:#12286f;--w:98%;--r:0.6deg">
+  <h3><button class="lid" type="button" aria-expanded="false" aria-controls="case2"><i class="lt"></i><i class="lt"></i><span class="plate">Fabric Artist · Anjor<em>Jan 2026 – Mar 2026</em></span><i class="chev" aria-hidden="true"></i></button></h3>
+  <div class="inside" id="case2" role="region" aria-label="Fabric Artist · Anjor"><div class="in-wrap"><div class="in-head"><b>Fabric Artist</b><small>Anjor</small><span>Jan 2026 – Mar 2026</span></div><ul>
+            <li>Created original textile artwork for sarees while working within production, material and client requirements.</li>
+            <li>Translated concepts into finished products while maintaining visual consistency and quality.</li>
+          </ul></div></div>
+  <div class="base"></div>
+</article><article class="suit " data-i="3" style="--c:#d6a23a;--t:#9c7420;--w:95%;--r:-0.5deg">
+  <h3><button class="lid" type="button" aria-expanded="false" aria-controls="case3"><i class="lt"></i><i class="lt"></i><span class="plate">Fabric Artist · AAS Painting<em>Jul 2025 – Jan 2026</em></span><i class="chev" aria-hidden="true"></i></button></h3>
+  <div class="inside" id="case3" role="region" aria-label="Fabric Artist · AAS Painting"><div class="in-wrap"><div class="in-head"><b>Fabric Artist</b><small>AAS Painting</small><span>Jul 2025 – Jan 2026</span></div><ul>
+            <li>Designed and hand-painted custom textile products using composition, colour and illustration.</li>
+            <li>Adapted designs to product requirements while maintaining quality and consistency.</li>
+          </ul></div></div>
+  <div class="base"></div>
+</article><article class="suit old" data-i="4" style="--c:#8a6a4a;--t:#5e4630;--w:97%;--r:-0.4deg">
+  <h3><button class="lid" type="button" aria-expanded="false" aria-controls="case4"><i class="lt"></i><i class="lt"></i><span class="plate">Teaching Intern<em>15-day internship</em></span><i class="chev" aria-hidden="true"></i></button></h3>
+  <div class="inside" id="case4" role="region" aria-label="Teaching Intern"><div class="in-wrap"><div class="in-head"><b>Teaching Intern</b><small>Bharati Vidyapeeth English Medium School</small><span>15-day internship</span></div><ul>
+            <li>Planned and conducted classroom activities while adapting communication to different learning needs.</li>
+            <li>Developed skills in observation, structured planning, communication and understanding user perspectives.</li>
+          </ul></div></div>
+  <div class="base"></div>
+</article></div>
+
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section class="section" id="education">
+  <div class="wrap sec-center">
+    <h2 class="reveal">Education <em>&amp; skills.</em></h2>
+
+    <div class="edu-wrap">
+        <div class="reveal">
+          <h4>Education</h4>
+          <ul class="edu">
+            <li class="ec c1"><i class="ei"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5.5"/><path d="M8.5 13.5L7 21l5-2.6L17 21l-1.5-7.5"/></svg></i><div><b>Arena Animation</b><p>Advanced Certificate in UI/UX Design</p></div><span>2026</span></li>
+            <li class="ec c2"><i class="ei"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-.9 1.6-2-.4-1.2.2-2.2 1.5-2.2H17a4 4 0 0 0 4-4C21 6.5 17 3 12 3z"/><circle cx="7.5" cy="11" r="1.1"/><circle cx="10.5" cy="7.2" r="1.1"/><circle cx="15" cy="7.8" r="1.1"/></svg></i><div><b>SNDT Women’s University</b><p>Bachelor of Visual Arts (Painting)</p></div><span>2023 – 2026</span></li>
+            <li class="ec c3"><i class="ei"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16.5 4.5a2 2 0 0 1 3 0 2 2 0 0 1 0 3L8 19z"/><path d="M14.5 6.5l3 3"/></svg></i><div><b>Bharati Vidyapeeth</b><p>Art Teacher Diploma (ATD)</p></div><span>2021 – 2023</span></li>
+          </ul>
+        </div>
+        <div class="reveal skills-box">
+          <div class="sk-top"><h4>Skills</h4></div>
+          <p class="sk-hint">Hover to nudge them, or grab one and move it around.</p>
+          <ul class="tagbox" id="tagbox"><li class="tag g-ux">UX psychology</li><li class="tag g-ux">user research</li><li class="tag g-ux">information architecture</li><li class="tag g-ux">user flows</li><li class="tag g-ux">wireframing</li><li class="tag g-ux">prototyping</li><li class="tag g-ux">responsive design</li><li class="tag g-ux">design systems</li><li class="tag g-ux">usability</li><li class="tag g-ux">interaction design</li><li class="tag g-vis">Typography</li><li class="tag g-vis">layout</li><li class="tag g-vis">colour theory</li><li class="tag g-vis">branding</li><li class="tag g-vis">graphic design</li><li class="tag g-vis">illustration</li><li class="tag g-vis">visual storytelling</li><li class="tag g-soft">Problem solving</li><li class="tag g-soft">communication</li><li class="tag g-soft">collaboration</li><li class="tag g-soft">time management</li><li class="tag g-soft">adaptability</li><li class="tag g-soft">attention to detail</li><li class="tag g-soft">creative thinking</li><li class="tag g-soft">presentation</li></ul>
+          <p class="sk-legend" aria-hidden="true"><span class="g-ux">UX</span><span class="g-vis">Visual</span><span class="g-soft">Soft</span></p>
+        </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HIRE ============ -->
+<section class="hire" id="hire" aria-label="Work with me">
+  <div class="wrap">
+    <div class="hire-copy reveal">
+      <h3>Looking for a UI/UX designer?</h3>
+      <p>Research, logic and a painter’s eye, on products like GearUp and Siterix Pro. Let’s talk about your team.</p>
+    </div>
+    <div class="hire-cta reveal">
+      <a class="btn dark" href="mailto:sheetalrkukadiya@gmail.com?subject=UI%2FUX%20design%20role">Email me</a>
+      <a class="btn ghost" href="#work">See the case studies</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="section gallery" id="gallery">
+  <div class="wrap">
+    <p class="chap reveal"><b>07</b>Away from the screen</p>
+    <h2 class="reveal">Gallery</h2>
+    <p class="sub reveal">My work: paintings, wall murals, installations, exhibitions and 15+ workshops.</p>
+    <div class="g-filter reveal" id="gFilter" role="tablist" aria-label="Gallery categories" hidden></div>
+    <div class="wall">
+      <figure class="frame reveal" style="--ar:3/4">
+        <button type="button" class="fr" data-g="0" aria-label="View painting 1 larger"><span class="mat"><span class="art" data-art="201|#14224f,#1c3aa9,#f3e6c8,#e2553a,#f7efe0"></span></span></button>
+      </figure>
+      <figure class="frame reveal" style="--ar:5/4">
+        <button type="button" class="fr" data-g="1" aria-label="View painting 2 larger"><span class="mat"><span class="art" data-art="212|#241012,#a8323a,#e2553a,#f0b97a,#efe8da"></span></span></button>
+      </figure>
+      <figure class="frame reveal" style="--ar:1/1">
+        <button type="button" class="fr" data-g="2" aria-label="View painting 3 larger"><span class="mat"><span class="art" data-art="223|#1d2a22,#8fb5a0,#e9d5c2,#c97b63,#f4efe6"></span></span></button>
+      </figure>
+      <figure class="frame reveal" style="--ar:4/5">
+        <button type="button" class="fr" data-g="3" aria-label="View painting 4 larger"><span class="mat"><span class="art" data-art="234|#1a0f1f,#e2553a,#d8a24a,#4b3fd1,#f1e4d0"></span></span></button>
+      </figure>
+      <figure class="frame reveal" style="--ar:4/3">
+        <button type="button" class="fr" data-g="4" aria-label="View painting 5 larger"><span class="mat"><span class="art" data-art="245|#0f1b2d,#2f5fd0,#7fb3ff,#f2b134,#e8edf5"></span></span></button>
+      </figure>
+      <figure class="frame reveal" style="--ar:1/1">
+        <button type="button" class="fr" data-g="5" aria-label="View painting 6 larger"><span class="mat"><span class="art" data-art="256|#15122b,#4b3fd1,#e2553a,#d8a24a,#efe8da"></span></span></button>
+      </figure>
+      <figure class="frame reveal" style="--ar:3/4">
+        <button type="button" class="fr" data-g="6" aria-label="View painting 7 larger"><span class="mat"><span class="art" data-art="267|#1c1328,#6a4bd8,#2eb67d,#ecb22e,#efe8da"></span></span></button>
+      </figure>
+      <figure class="frame reveal" style="--ar:5/4">
+        <button type="button" class="fr" data-g="7" aria-label="View painting 8 larger"><span class="mat"><span class="art" data-art="278|#101214,#2d3440,#c8f03c,#ff7a2f,#e8ecef"></span></span></button>
+      </figure>
+      <figure class="frame reveal" style="--ar:3/4">
+        <button type="button" class="fr" data-g="8" aria-label="View painting 9 larger"><span class="mat"><span class="art" data-art="289|#0c1a1f,#0f6b78,#4fd1c5,#6a4bd8,#e6f4f1"></span></span></button>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="chap reveal"><b>08</b>So, shall we talk?</p>
+    <h2 class="reveal">Let’s design something <em>people understand.</em></h2>
+    <p class="contact-lead reveal">Hiring for a UI/UX role, or building a product that needs a designer? Write to me, I’d like to hear about it.</p>
+    <div class="cta-row reveal">
+      <a class="btn on-blue" href="mailto:sheetalrkukadiya@gmail.com?subject=UI%2FUX%20design%20role">Email me</a>
+      <a class="btn ghost-w" href="tel:+917796346925">Call +91 77963 46925</a>
+    </div>
+    <div class="contact-grid reveal">
+      <div><h5>Email</h5><a href="mailto:sheetalrkukadiya@gmail.com">sheetalrkukadiya@gmail.com</a></div>
+      <div><h5>Phone</h5><a href="tel:+917796346925">+91 77963 46925</a></div>
+      <div><h5>Behance</h5><a href="https://www.behance.net/sheetalkukadiya1" target="_blank" rel="noopener">Behance profile ↗</a></div>
+      <div><h5>Based in</h5><span>Pune, India</span></div>
+    </div>
+  </div>
+  <div class="foot-land" id="footLand" aria-hidden="true"></div>
+  <footer class="foot"><p>Sheetal Kukadiya · <span id="year">2026</span></p></footer>
+</section>
+
+</main>
+
+<!-- case study reader -->
+<dialog id="paper" class="paper" tabindex="-1" autofocus aria-label="Case study">
+  <div class="p-bar">
+    <button class="p-back" id="paperClose" type="button" aria-label="Back to the library"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6"/></svg><span>Library</span></button>
+    <span class="p-title" id="pTitle"></span>
+    <i class="p-prog" id="pProg"></i>
+  </div>
+  <article class="p-article" id="pArticle"></article>
+</dialog>
+
+<dialog id="lightbox" class="lightbox" aria-label="Painting">
+  <button class="lb-close" id="lbClose" type="button" aria-label="Close">✕</button>
+  <button class="lb-nav prev" id="lbPrev" type="button" aria-label="Previous painting">←</button>
+  <figure class="lb-fig"><div class="lb-art" id="lbArt"></div><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-nav next" id="lbNext" type="button" aria-label="Next painting">→</button>
+</dialog>
+
+<script src="script.js?v=2"></script>
+</body>
+</html>

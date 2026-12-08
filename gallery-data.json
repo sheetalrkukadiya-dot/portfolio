@@ -1,0 +1,134 @@
+[
+  {
+    "src": "gallery/01-paintings/01-oil-painting.jpg",
+    "cat": "Paintings"
+  },
+  {
+    "src": "gallery/01-paintings/02-festival-figures.jpg",
+    "cat": "Paintings"
+  },
+  {
+    "src": "gallery/01-paintings/03-human-and-machine.jpg",
+    "cat": "Paintings"
+  },
+  {
+    "src": "gallery/01-paintings/04-avocado-toast-sketchbook.jpg",
+    "cat": "Paintings"
+  },
+  {
+    "src": "gallery/01-paintings/05-figure-with-lamp.jpg",
+    "cat": "Paintings"
+  },
+  {
+    "src": "gallery/01-paintings/06-strawberry-pastry.jpg",
+    "cat": "Paintings"
+  },
+  {
+    "src": "gallery/01-paintings/07-tea-set.jpg",
+    "cat": "Paintings"
+  },
+  {
+    "src": "gallery/01-paintings/08-croquettes.jpg",
+    "cat": "Paintings"
+  },
+  {
+    "src": "gallery/01-paintings/09-seated-figure-sketch.jpg",
+    "cat": "Paintings"
+  },
+  {
+    "src": "gallery/01-paintings/10-fruit-still-life.jpg",
+    "cat": "Paintings"
+  },
+  {
+    "src": "gallery/01-paintings/11-breakfast-plate.jpg",
+    "cat": "Paintings"
+  },
+  {
+    "src": "gallery/01-paintings/12-cloud-landscape.jpg",
+    "cat": "Paintings"
+  },
+  {
+    "src": "gallery/01-paintings/13-pencil-portrait-of-two.jpg",
+    "cat": "Paintings"
+  },
+  {
+    "src": "gallery/01-paintings/14-red-apples.jpg",
+    "cat": "Paintings"
+  },
+  {
+    "src": "gallery/01-paintings/15-portrait.jpg",
+    "cat": "Paintings"
+  },
+  {
+    "src": "gallery/01-paintings/16-grilled-corn.jpg",
+    "cat": "Paintings"
+  },
+  {
+    "src": "gallery/01-paintings/17-still-life-with-pot.jpg",
+    "cat": "Paintings"
+  },
+  {
+    "src": "gallery/01-paintings/18-cupcake.jpg",
+    "cat": "Paintings"
+  },
+  {
+    "src": "gallery/02-murals/01-mural-in-progress.jpg",
+    "cat": "Murals"
+  },
+  {
+    "src": "gallery/02-murals/02-painting-the-mural.jpg",
+    "cat": "Murals"
+  },
+  {
+    "src": "gallery/03-exhibitions/01-annual-art-exhibition.jpg",
+    "cat": "Exhibitions"
+  },
+  {
+    "src": "gallery/03-exhibitions/02-exhibition-view.jpg",
+    "cat": "Exhibitions"
+  },
+  {
+    "src": "gallery/03-exhibitions/03-paper-sketch-installation.jpg",
+    "cat": "Exhibitions"
+  },
+  {
+    "src": "gallery/03-exhibitions/04-sketch-wall.jpg",
+    "cat": "Exhibitions"
+  },
+  {
+    "src": "gallery/03-exhibitions/05-portrait-exhibition-room.jpg",
+    "cat": "Exhibitions"
+  },
+  {
+    "src": "gallery/03-exhibitions/06-wire-and-shadow-installation.jpg",
+    "cat": "Exhibitions"
+  },
+  {
+    "src": "gallery/04-workshops/01-clay-Ganesha-workshop.jpg",
+    "cat": "Workshops"
+  },
+  {
+    "src": "gallery/04-workshops/02-clay-Ganesha-on-a-paper-lotus.jpg",
+    "cat": "Workshops"
+  },
+  {
+    "src": "gallery/04-workshops/03-bird-house-workshop-at-Barclays.jpg",
+    "cat": "Workshops"
+  },
+  {
+    "src": "gallery/04-workshops/04-bird-house-workshop-group-at-Barclays.jpg",
+    "cat": "Workshops"
+  },
+  {
+    "src": "gallery/05-college-act/01-college-act-behind-the-scenes.jpg",
+    "cat": "College act"
+  },
+  {
+    "src": "gallery/05-college-act/02-college-act-recreating-a-painting.jpg",
+    "cat": "College act"
+  },
+  {
+    "src": "gallery/06-talks/01-presentation.jpg",
+    "cat": "Talks"
+  }
+]

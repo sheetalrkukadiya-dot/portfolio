@@ -1,0 +1,11 @@
+{
+  "name": "sheetal-kukadiya-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio of Sheetal Kukadiya, UI/UX & Visual Designer",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "gallery": "node build-gallery.js"
+  }
+}
